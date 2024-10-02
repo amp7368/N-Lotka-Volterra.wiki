@@ -2,7 +2,7 @@
 
 -   Conda environment manager to manage dependencies
 -   If using the GPU for calculations, this must be a **Nvidia** GPU with CUDA capability
--   If using GPU, install the (CUDA toolkit)[https://developer.nvidia.com/cuda-downloads]
+-   If using GPU, install the [CUDA toolkit](https://developer.nvidia.com/cuda-downloads)
 
 # Steps to run
 
