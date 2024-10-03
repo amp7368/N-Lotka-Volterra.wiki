@@ -8,20 +8,20 @@ Connect to either SQLite or PostgreSQL
 
 ## Load-Parameters
 
-(currently hardcoded in `src\config\parameters\small_world\small_world_parameters.py`, but in the future, this will be loaded from JSON using multiple types
+currently hardcoded in `src\config\parameters\small_world\small_world_parameters.py`, but in the future, this will be loaded from JSON using multiple types of parameter classes.
 
 ## Start-Threadpool
 
-Start threads equal to the thread_count variable in `./ProgramEnv.json`. While there are simulations left to be run, [Run Simulation](#Run-Simulation) & [[#Save-and-Analyze]].
+Start threads equal to the thread_count variable in `./ProgramEnv.json`. While there are simulations left to be run, [Run Simulation](#Run-Simulation) &
 
 ## Run-Simulation
 
-Generate several settings objects each specific to a SimulationTrial, and a Graph from each settings object. Convert each graph to a population and coefficient matrices. Next, for each settings & graph, [[#Run a Trial]]
+Generate several settings objects each specific to a SimulationTrial, and a Graph from each settings object. Convert each graph to a population and coefficient matrices. Next, for each settings & graph, [Run-a-Trial](#Run-a-Trial)
 
 ## Run-a-Trial
 
 Actually run the trial simulation, either on the CPU or GPU. Run the simulation for some timesteps with a precise euler step, and average the results into the final array with the final less precise euler step.
-Start to [[#Save and Analyze]] on a different thread. Repeat [[#Run Simulation]]
+Start to [Save-and-Analyze](#Save-and-Analyze) on a different thread. Repeat [Run-Simulation](#Run-Simulation)
 
 ## Save-and-Analyze
 
